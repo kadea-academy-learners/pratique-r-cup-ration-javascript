@@ -1,0 +1,8 @@
+{
+  "name": "kin-marche-javascript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verifier": "node verifier.js"
+  }
+}
